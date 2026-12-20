@@ -1,0 +1,39 @@
+.container {
+  padding: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+.sub-container div {
+  border: 1px solid black;
+  border-radius: 50px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0.2;
+  }
+
+  to {
+    opacity: 2;
+  }
+}
+.fade-in {
+  animation: fadeIn 2s ease-in infinite;
+}
+
+.sub-container img {
+  width: 250px;
+  height: 250px;
+  border-radius: 30px;
+  padding: 10px;
+}
+.sub-container p {
+  padding: 2px;
+  font-size: 20px;
+  text-align: center;
+  color: rgb(42, 140, 165);
+}

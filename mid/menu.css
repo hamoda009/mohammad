@@ -1,0 +1,153 @@
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5eee6;
+}
+
+
+
+
+.navbar {
+    background-color: #493426;
+    padding: 15px;
+}
+
+.navbar-brand {
+    color: white;
+    font-weight: bold;
+}
+
+.nav-link {
+    color: white;
+    margin-left: 15px;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #d6b894;
+}
+
+
+
+
+.page-header {
+    background-color: #6b4b36;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.page-header h1 {
+    font-size: 40px;
+}
+
+
+
+
+.menu-section {
+    padding: 60px 0;
+}
+
+.section-title {
+    text-align: center;
+    color: #493426;
+    margin-bottom: 35px;
+}
+
+.menu-card {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 12px;
+    transition: 0.3s;
+    height: 100%;
+}
+
+.menu-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.menu-card h4 {
+    color: #493426;
+    margin-top: 15px;
+}
+
+.menu-card p {
+    color: #777;
+}
+
+.menu-card h5 {
+    color: #8b5e3c;
+    font-weight: bold;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+}
+
+
+
+
+.offers-section {
+    padding: 60px 0;
+    background-color: #e9dccc;
+}
+
+.offer-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+}
+
+.offer-card h4 {
+    color: #493426;
+}
+
+.offer-card h5 {
+    color: #8b5e3c;
+    font-weight: bold;
+}
+
+
+
+
+.table-section {
+    padding: 60px 0;
+}
+
+.table {
+    background-color: white;
+}
+
+.table thead {
+    background-color: #493426;
+    color: white;
+}
+
+
+
+
+.footer {
+    background-color: #493426;
+    color: white;
+    padding: 30px;
+}
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+section {
+    animation: fadeIn 1s ease;
+}

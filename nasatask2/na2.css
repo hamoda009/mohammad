@@ -1,0 +1,202 @@
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+background-color: #f4f4f4;
+}
+
+.nasa-footer {
+background-color: #000000;
+color: #ffffff;
+padding: 50px 20px 30px;
+}
+.footer-container {
+max-width: 1320px;
+margin: 0 auto;
+}
+
+.footer-top {
+display: grid;
+grid-template-columns: 2.2fr 1fr 1fr 1fr 1.3fr;
+gap: 30px;
+padding-bottom: 40px;
+}
+
+.nasa-logo {
+width: 65px;
+margin-bottom: 20px;
+}
+.footer-brand h2 {
+font-size: 1.25rem;
+font-weight: 700;
+line-height: 1.3;
+margin-bottom: 15px;
+max-width: 320px;
+}
+.brand-desc {
+color: #959599;
+font-size: 0.875rem;
+line-height: 1.6;
+margin-bottom: 20px;
+max-width: 350px;
+}
+.mission-link {
+display: block;
+color: #ffffff;
+text-decoration: none;
+font-size: 0.875rem;
+margin-bottom: 15px;
+}
+.mission-link:hover {
+text-decoration: underline;
+}
+.join-link {
+display: inline-flex;
+align-items: center;
+gap: 8px;
+color: #ffffff;
+text-decoration: none;
+font-weight: 700;
+font-size: 0.95rem;
+}
+.arrow-circle {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+width: 20px;
+height: 20px;
+background-color: #e43700;
+border-radius: 50%;
+font-size: 0.7rem;
+transition: transform 0.2s ease;
+}
+.join-link:hover .arrow-circle {
+transform: translateX(3px);
+}
+
+.footer-col ul,
+.social-links,
+.legal-links {
+list-style: none;
+}
+.footer-col ul li {
+margin-bottom: 14px;
+}
+.footer-col ul li a {
+color: #ffffff;
+text-decoration: none;
+font-size: 0.875rem;
+display: inline-flex;
+align-items: center;
+gap: 8px;
+}
+.footer-col ul li a:hover {
+text-decoration: underline;
+}
+
+.live-badge {
+border: 1px solid #e43700;
+color: #ffffff;
+font-size: 0.65rem;
+font-weight: 700;
+padding: 1px 5px;
+border-radius: 2px;
+letter-spacing: 0.5px;
+}
+
+.footer-social h3 {
+color: #959599;
+font-size: 0.95rem;
+font-weight: 600;
+margin-bottom: 15px;
+}
+.social-icons {
+display: flex;
+gap: 10px;
+margin-bottom: 20px;
+}
+.social-icons a {
+display: inline-flex;
+align-items: center;
+justify-content: center;
+width: 34px;
+height: 34px;
+background-color: #262629;
+color: #ffffff;
+border-radius: 50%;
+text-decoration: none;
+font-size: 0.9rem;
+transition: background-color 0.2s ease;
+}
+.social-icons a:hover {
+background-color: #444449;
+}
+.social-links li {
+margin-bottom: 12px;
+}
+.social-links li a {
+color: #ffffff;
+text-decoration: none;
+font-size: 0.875rem;
+}
+.social-links li a:hover {
+text-decoration: underline;
+}
+
+.footer-divider {
+border: none;
+border-top: 1px solid #2e2e32;
+margin-bottom: 25px;
+}
+
+.legal-links {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+margin-bottom: 20px;
+}
+.legal-links li a {
+color: #959599;
+text-decoration: none;
+font-size: 0.8rem;
+}
+.legal-links li a:hover {
+color: #ffffff;
+text-decoration: underline;
+}
+.page-meta {
+display: flex;
+flex-wrap: wrap;
+gap: 25px;
+color: #959599;
+font-size: 0.8rem;
+}
+.page-meta strong {
+color: #d1d1d6;
+font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+.footer-top {
+grid-template-columns: repeat(2, 1fr);
+}
+.footer-brand {
+grid-column: span 2;
+}
+}
+@media (max-width: 600px) {
+.footer-top {
+grid-template-columns: 1fr;
+}
+.footer-brand {
+grid-column: span 1;
+}
+.legal-links, .page-meta {
+flex-direction: column;
+gap: 10px;
+}
+}

@@ -1,0 +1,162 @@
+.grid {
+  display: flex;
+  width: 70%;
+  margin: auto;
+  flex-direction: column;
+  gap: 70px;
+}
+
+.card {
+  background-color: rgb(245, 14, 183);
+  padding: 20px;
+  border-radius: 20px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.fide-in {
+  animation: fideIn 2s ease infinite alternate;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0.2;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+.slide-left {
+  animation: slideLeft 2s infinite alternate;
+}
+
+@keyframes slideLeft {
+  from {
+    transform: translate(40px);
+  }
+
+  to {
+    transform: translate(-40px);
+  }
+}
+.bounce {
+  animation: bounce 3s infinite;
+}
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-30px);
+  }
+}
+
+.routat {
+  animation: routat 5s linear infinite;
+}
+
+@keyframes routat {
+  from {
+    transform: routat(0deg);
+  }
+
+  to {
+    transform: routat(360deg);
+  }
+}
+
+.pulse {
+  animation: pulse 3s infinite;
+}
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.2);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.glow {
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from {
+    box-shadow: 0 0 5px blue;
+  }
+  to {
+    box-shadow: 0 0 25px red;
+  }
+}
+
+.transform {
+  transition: 0.4s ease;
+}
+.t-translate:hover {
+  transform: translateX(20px) translateY(-20px);
+}
+.t-scale:hover {
+  transform: scale (1.2);
+}
+.t-rotate:hover {
+  transform: rotate(10deg);
+}
+.t-skew:hover {
+  transform: skewX(15deg);
+}
+.t-flip {
+  perspective: 300px;
+}
+.t-inner-flip {
+  transform: 0.6s;
+  transform-style: preserve-3d;
+}
+.t-flip:hover,
+.t-inner-flip {
+  transform: rotateY (180deg);
+  background-color: rgb(42, 165, 54);
+}
+
+@media (max-width: 1440) {
+  .grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .grid {
+    width: 50%;
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 500px) {
+  .grid {
+    width: 5%;
+    grid-template-columns: repeat(1, 1fr);
+  }
+
+  .card {
+    padding: 5px;
+  }
+}
